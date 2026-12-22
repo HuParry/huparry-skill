@@ -1,8 +1,3 @@
----
-name: hydro-plugin-services
-description: Hydro plugin service APIs including SettingService (plugin configuration), StorageService/StorageModel (file storage), TaskModel (background job queue), ScheduleModel (delayed task execution), and OAuth provider registration for third-party login.
----
-
 # Hydro Plugin Development: Settings, Storage & OAuth Services
 
 This skill covers service-level APIs for Hydro plugins: declaring plugin settings, file storage operations, and registering OAuth login providers.

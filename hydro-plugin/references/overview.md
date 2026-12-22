@@ -1,8 +1,3 @@
----
-name: hydro-plugin-overview
-description: Hydro plugin fundamentals including entry patterns (function-style apply, class-style Service, and mixed mode), import conventions, plugin package structure, database access (ctx.db and deprecated db), management scripts (ctx.addScript), and a complete minimal working example.
----
-
 # Hydro Plugin Development: Overview & Fundamentals
 
 This skill covers the absolute basics of writing a Hydro plugin: the entry function, import conventions, plugin package structure, and a minimal working example.
@@ -463,4 +458,4 @@ await iterateAllProblem(['title', 'content'], async (pdoc, current?, total?) => 
 | DB Access | `ctx.db.collection()`, `ctx.db.paginate()` | MongoDB operations |
 | Templates | `templates/*.html` directory | Nunjucks server-rendered HTML |
 
-See also: `hydro-plugin-handler` for routes/handlers, `hydro-plugin-hooks` for events, `hydro-plugin-frontend` for templates/UI/i18n, `hydro-plugin-services` for storage/settings/oauth.
+See also: [handler](handler.md) for routes/handlers, [hooks](hooks.md) for events, [frontend](frontend.md) for templates/UI/i18n, [services](services.md) for storage/settings/oauth.

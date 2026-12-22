@@ -1,8 +1,3 @@
----
-name: hydro-plugin-frontend
-description: Guide to frontend plugin development including page registration (NamedPage, AutoloadPage), Nunjucks templates, UI injection, and internationalization (i18n). Build interactive frontend features for Hydro plugins.
----
-
 # Hydro Plugin Development: Frontend, Templates, UI & Integration
 
 This skill covers the frontend side of Hydro plugins: page registration (`addPage`), Nunjucks templates, UI injection (`injectUI`), internationalization (`i18n`).

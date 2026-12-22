@@ -1,8 +1,3 @@
----
-name: hydro-plugin-hooks
-description: Complete reference to Hydro's event system including event API (ctx.on/emit/broadcast), cluster-safe broadcasting, 60+ event types, resource cleanup (ctx.effect), timed tasks (ctx.interval), and replaceable modules (ctx.provideModule).
----
-
 # Hydro Plugin Development: Event System & Hooks
 
 This skill covers Hydro's event system: how to listen for system events, broadcast across processes, manage plugin lifecycle resources, and provide replaceable modules.
