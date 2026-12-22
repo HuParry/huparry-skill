@@ -1,10 +1,11 @@
 # HuParry Skills
 
-本仓库收录两个 Codex skill，分别用于 Hydro OJ 插件开发和 Apple 平台界面设计。
+本仓库收录三个 Codex skill，涵盖 Hydro OJ 插件开发、NoneBot2 插件开发和 Apple 平台界面设计。
 
 | Skill | 用途 |
 | --- | --- |
 | [hydro-plugin](hydro-plugin/SKILL.md) | 开发、调试和审查 Hydro OJ 插件，按任务加载相关文档 |
+| [nonebot-plugin-dev](nonebot-plugin-dev/SKILL.md) | 编写和调试 NoneBot2 插件，处理消息、会话、定时任务和 OneBot V11 事件 |
 | [apple-design](apple-design/SKILL.md) | 根据 Apple 人机界面指南审查和改进界面，创建 Apple 风格的网页 |
 
 ## 安装
@@ -12,7 +13,7 @@
 在 Codex 对话中指定要安装的 skill，例如
 
 ```text
-请安装 https://github.com/HuParry/huparry-skill 中的 hydro-plugin 和 apple-design。
+请安装 https://github.com/HuParry/huparry-skill 中的 hydro-plugin、nonebot-plugin-dev 和 apple-design。
 ```
 
 也可以将所需的整个 skill 目录复制到 `~/.codex/skills/`，保留 `SKILL.md` 和配套文件。
@@ -23,6 +24,10 @@
 
 ```text
 使用 $hydro-plugin 为 Hydro 编写一个带设置页面和保存接口的插件。
+```
+
+```text
+使用 $nonebot-plugin-dev 编写一个支持多轮对话的天气查询插件。
 ```
 
 ```text
